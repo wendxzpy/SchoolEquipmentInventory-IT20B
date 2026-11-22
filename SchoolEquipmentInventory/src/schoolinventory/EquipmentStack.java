@@ -102,4 +102,8 @@ public class EquipmentStack {
 
         return stack[index];
     }
+    public int getTop() {
+    return top;
+}
+
 }
